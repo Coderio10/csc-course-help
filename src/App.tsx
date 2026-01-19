@@ -12,7 +12,7 @@ import CourseDetailPage from './components/CourseDetailPage';
 
 
 // Main App Component
-const LovableApp = () => {
+const StudyApp = () => {
   const [currentPage, setCurrentPage] = useState<string>('home');
   const [selectedCourse, setSelectedCourse] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -55,4 +55,4 @@ const LovableApp = () => {
   );
 };
 
-export default LovableApp;
+export default StudyApp;

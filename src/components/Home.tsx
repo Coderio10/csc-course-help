@@ -62,7 +62,7 @@ const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, setSelectedCourse }
                             </div>
                             <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Approach</h3>
                             <p className="text-gray-600 leading-relaxed">
-                                We don't create content—we find the best. Every resource is handpicked, tested, and organized to help you master your departmental subjects independently.
+                                We don't create content, we find the best. Every resource is handpicked, tested, and organized to help you master your departmental subjects independently.
                             </p>
                             </div>
                         </div>
